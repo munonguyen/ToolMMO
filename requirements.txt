@@ -1,0 +1,12 @@
+python-dotenv>=1.0.1
+pydantic>=2.7.0,<3.0.0
+crewai[google-genai]>=0.100.0
+langchain-core>=0.3.0
+openai>=1.83.0,<3.0.0
+moviepy>=2.0.0
+Pillow>=10.0.0
+requests>=2.32.0
+httpx>=0.27.0
+apscheduler>=3.10.4
+tenacity>=8.3.0
+pytest>=8.0.0
